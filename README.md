@@ -32,6 +32,8 @@ CAU 15 xoa du lieu co so da tao, sau khi xoa thanh cong, kiem tra lai path o cau
 <img width="1888" height="1054" alt="image" src="https://github.com/user-attachments/assets/815c35e2-9786-483d-9451-a38ed296f516" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/361a10da-6b00-48a4-9c35-3b88d55cfcb8" />
 CAU 16 mo file dulieu.sql o cau 14
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/650e6bca-0afb-4bb5-8bb8-b35fbaf67e91" />
+CAU 17 upload file dulieu.sql
 
 
 
